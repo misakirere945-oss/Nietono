@@ -1,0 +1,31 @@
+name: Host contracts (not NDS certification)
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  host:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ['3.11', '3.12']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -r requirements.txt
+      - run: python tools/knds.py doctor
+      - run: python tools/knds.py scan examples/minimal/source --out reports/inventory.json
+      - run: python tools/knds.py validate examples/minimal/project.json --out reports/preflight.json
+      - run: python tools/knds.py simulate examples/minimal/project.json --choices 0 --out reports/left.json
+      - run: python tools/knds.py simulate examples/minimal/project.json --choices 1 --out reports/right.json
+      - run: python -m unittest discover -s tests -v
+      - run: python tools/check_docs.py

@@ -4,9 +4,11 @@
 
 ## 当前发布内容
 
-Release 标题建议：`KRKR → NDS 移植标准与 AI 开发手册 v0.1.0-draft.1`
+Release 标题：`Nietono v0.1.0-draft.1 · KRKR → NDS 标准与 AI 开发手册`
 
-Tag 建议：`knds-spec-v0.1.0-draft.1`；勾选 Pre-release，说明这是契约和参考工具预发布，不能写“通用引擎完成版”。
+Tag：`v0.1.0-draft.1`；勾选 Pre-release，说明这是契约和参考工具预发布，不能写“通用引擎完成版”。
+
+当前仓库：https://github.com/misakirere945-oss/Nietono 。直接上游为 [NDS CPyMO](https://github.com/Blueteemo/CPyMO)，详见 ../UPSTREAM.md。
 
 上传普通源文件到仓库根目录，使 AI 能直接读取 AGENTS.md、README.md、STATUS.md、docs/、schemas/、tools/ 和 tests/，不要只放一个 ZIP 下载附件。
 

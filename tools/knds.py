@@ -302,6 +302,11 @@ def emit(value, out=None):
     print(text,end='')
 
 def main(argv=None):
+    # JSON output is UTF-8 on every host, including redirected Windows consoles.
+    # Embedded callers may supply StringIO or another stream without reconfigure.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, 'reconfigure'):
+            stream.reconfigure(encoding='utf-8')
     parser=argparse.ArgumentParser(description=__doc__)
     sub=parser.add_subparsers(dest='cmd',required=True)
     sub.add_parser('doctor')

@@ -53,9 +53,9 @@
       "expected_exit_code": 0
     }
   ],
-  "unit_tests_passed": 45,
+  "unit_tests_passed": 46,
   "native_emulator_tested": false,
   "hardware_tested": false,
-  "github_ci_executed": false,
-  "github_published": false
+  "github_ci_url": "https://github.com/misakirere945-oss/Nietono/actions",
+  "github_repository": "https://github.com/misakirere945-oss/Nietono"
 }

@@ -7,6 +7,7 @@ test_both_routes_preserved (test_contract.ProjectTests.test_both_routes_preserve
 test_call_return_preserves_continuation (test_contract.ProjectTests.test_call_return_preserves_continuation) ... ok
 test_case_colliding_asset_path (test_contract.ProjectTests.test_case_colliding_asset_path) ... ok
 test_cli_release_exit_code (test_contract.ProjectTests.test_cli_release_exit_code) ... ok
+test_cli_unicode_with_legacy_console_encoding (test_contract.ProjectTests.test_cli_unicode_with_legacy_console_encoding) ... ok
 test_duplicate_event (test_contract.ProjectTests.test_duplicate_event) ... ok
 test_duplicate_json_keys_rejected (test_contract.ProjectTests.test_duplicate_json_keys_rejected) ... ok
 test_exponent_overflow_rejected (test_contract.ProjectTests.test_exponent_overflow_rejected) ... ok
@@ -45,6 +46,6 @@ test_unclosed_tjs_rejected (test_contract.ScannerTests.test_unclosed_tjs_rejecte
 test_utf16_bom (test_contract.ScannerTests.test_utf16_bom) ... ok
 
 ----------------------------------------------------------------------
-Ran 45 tests in 1.602s
+Ran 46 tests in 1.911s
 
 OK

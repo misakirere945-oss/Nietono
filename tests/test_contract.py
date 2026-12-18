@@ -57,6 +57,16 @@ class ProjectTests(unittest.TestCase):
     def test_literal_newline_not_runtime_escape(self):
         self.edit('ir.json',lambda a:a['scenes'][0]['events'][3]['args'].update(text='第一行\n第二行'))
         r=knds.simulate(self.file,[0]);self.assertEqual(next(t['text'] for t in r['trace'] if t['op']=='text'),'第一行\n第二行')
+    def test_cli_unicode_with_legacy_console_encoding(self):
+        text='第一行\n第二行'
+        self.edit('ir.json',lambda a:a['scenes'][0]['events'][3]['args'].update(text=text))
+        env=dict(os.environ,PYTHONIOENCODING='cp1252',PYTHONUTF8='0')
+        out=self.p/'trace.json'
+        r=subprocess.run([sys.executable,str(ROOT/'tools/knds.py'),'simulate',str(self.file),'--choices','0','--out',str(out)],env=env,capture_output=True)
+        self.assertEqual(r.returncode,0,r.stderr.decode('utf-8',errors='replace'))
+        result=json.loads(r.stdout.decode('utf-8'))
+        self.assertEqual(next(t['text'] for t in result['trace'] if t['op']=='text'),text)
+        self.assertEqual(result,knds.read_json(out))
     def test_duplicate_json_keys_rejected(self):
         p=self.p/'dup.json';p.write_text('{"a":1,"a":2}');self.assertRaises(knds.ContractError,knds.read_json,p)
     def test_nonfinite_numbers_rejected(self):

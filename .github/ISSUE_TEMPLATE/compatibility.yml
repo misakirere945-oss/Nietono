@@ -1,0 +1,28 @@
+name: 游戏兼容性或适配问题
+description: 记录具体作品、源指令、目标能力和证据
+body:
+  - type: textarea
+    id: versions
+    attributes:
+      label: 作品及版本
+      description: 游戏数据、适配器、规范、工具、本体版本；不要上传私有素材或存档。
+    validations:
+      required: true
+  - type: textarea
+    id: location
+    attributes:
+      label: 最小复现和源码位置
+      description: .ks 文件、行列、标签、事件 ID、操作步骤及预期行为。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 当前结果和证据
+      description: 区分静态检查、参考执行、模拟器、真机；设备测试请写模式与构建摘要。
+    validations:
+      required: true
+  - type: textarea
+    id: unresolved
+    attributes:
+      label: 未覆盖范围或未知项

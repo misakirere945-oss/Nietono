@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+reports/
+private/
+source-games/
+*.xp3
+*.dll
+*.exe
+*.nds
+*.csav
+*.sav
+**/save/

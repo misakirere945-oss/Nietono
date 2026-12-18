@@ -1,0 +1,38 @@
+{
+  "tool_version": "0.1.0-draft.1",
+  "stage": "release-contract",
+  "valid": false,
+  "release_ready": false,
+  "errors": [
+    "Release blocked: runtime is not integrated",
+    "Release blocked: runtime lacks required IR capabilities",
+    "Release blocked: adapter is not verified",
+    "Release blocked: runtime artifact and digest missing",
+    "Release blocked: required acceptance checks not passed",
+    "Release blocked: unresolved compatibility issues"
+  ],
+  "warnings": [
+    "A configured budget is not a measured runtime peak or hardware performance result.",
+    "Evidence declarations and file hashes cannot prove authenticity; maintainer review is still required."
+  ],
+  "scenes": 4,
+  "events": 15,
+  "assets": 1,
+  "required_capabilities": [
+    "ir.choice.1",
+    "ir.end.1",
+    "ir.jump.1",
+    "ir.layer.1",
+    "ir.present.1",
+    "ir.set.1",
+    "ir.text.1",
+    "ir.unlock.1",
+    "ir.wait.1"
+  ],
+  "graph_reachable_scenes": [
+    "done",
+    "left",
+    "right",
+    "start"
+  ]
+}

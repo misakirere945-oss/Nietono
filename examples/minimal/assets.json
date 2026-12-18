@@ -1,0 +1,15 @@
+{
+  "spec_version": "0.1.0-draft.1",
+  "assets": [
+    {
+      "id": "checker",
+      "kind": "image",
+      "path": "assets/checker.rgb555",
+      "sha256": "cc19cc2affe638d986e9a7fe2f81d0b405a971aaa5fc95cc9bad032c11c231b5",
+      "bytes": 73728,
+      "format": "rgb555-le",
+      "width": 256,
+      "height": 144
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "spec_version": "0.1.0-draft.1",
+  "tests": [
+    {
+      "id": "flow.paths",
+      "kind": "emulator",
+      "status": "not_run",
+      "profile": "ntr-baseline",
+      "notes": "尚未接入通用 NDS 运行时，不能填写通过。"
+    },
+    {
+      "id": "render.keyframes",
+      "kind": "emulator",
+      "status": "not_run",
+      "profile": "ntr-baseline",
+      "notes": "尚未接入通用 NDS 运行时，不能填写通过。"
+    },
+    {
+      "id": "ui.transitions",
+      "kind": "emulator",
+      "status": "not_run",
+      "profile": "ntr-baseline",
+      "notes": "尚未接入通用 NDS 运行时，不能填写通过。"
+    },
+    {
+      "id": "save.resume",
+      "kind": "emulator",
+      "status": "not_run",
+      "profile": "ntr-baseline",
+      "notes": "尚未接入通用 NDS 运行时，不能填写通过。"
+    },
+    {
+      "id": "audio.sync",
+      "kind": "emulator",
+      "status": "not_run",
+      "profile": "ntr-baseline",
+      "notes": "尚未接入通用 NDS 运行时，不能填写通过。"
+    },
+    {
+      "id": "performance",
+      "kind": "hardware",
+      "status": "not_run",
+      "profile": "ntr-baseline",
+      "notes": "尚未接入通用 NDS 运行时，不能填写通过。"
+    }
+  ],
+  "unresolved": [
+    "通用 NDS IR 后端尚未实现；本例只验证主机端契约。"
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "spec_version": "0.1.0-draft.1",
+  "entry": "start",
+  "scenes": [
+    {
+      "id": "start",
+      "events": [
+        {
+          "id": "start.layer",
+          "op": "layer",
+          "args": {
+            "id": "background",
+            "page": "back",
+            "asset": "checker",
+            "transform": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "opacity": 255,
+            "visible": true,
+            "blend": "normal"
+          },
+          "source": {
+            "file": "first.ks",
+            "line": 2,
+            "column": 1
+          }
+        },
+        {
+          "id": "start.present",
+          "op": "present",
+          "args": {
+            "transition_us": 0
+          },
+          "source": {
+            "file": "first.ks",
+            "line": 2,
+            "column": 1
+          }
+        },
+        {
+          "id": "start.set",
+          "op": "set",
+          "args": {
+            "scope": "story",
+            "key": "route",
+            "value": "none"
+          },
+          "source": {
+            "file": "first.ks",
+            "line": 2,
+            "column": 1
+          }
+        },
+        {
+          "id": "start.text",
+          "op": "text",
+          "args": {
+            "text": "欢迎来到双屏移植标准示例。",
+            "speaker": ""
+          },
+          "source": {
+            "file": "first.ks",
+            "line": 3,
+            "column": 1
+          }
+        },
+        {
+          "id": "start.choice",
+          "op": "choice",
+          "args": {
+            "options": [
+              {
+                "text": "左边",
+                "target": "left"
+              },
+              {
+                "text": "右边",
+                "target": "right"
+              }
+            ]
+          },
+          "source": {
+            "file": "first.ks",
+            "line": 4,
+            "column": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "left",
+      "events": [
+        {
+          "id": "left.set",
+          "op": "set",
+          "args": {
+            "scope": "story",
+            "key": "route",
+            "value": "left"
+          },
+          "source": {
+            "file": "first.ks",
+            "line": 7,
+            "column": 1
+          }
+        },
+        {
+          "id": "left.text",
+          "op": "text",
+          "args": {
+            "text": "选择了左边。"
+          },
+          "source": {
+            "file": "first.ks",
+            "line": 8,
+            "column": 1
+          }
+        },
+        {
+          "id": "left.jump",
+          "op": "jump",
+          "args": {
+            "target": "done"
+          },
+          "source": {
+            "file": "first.ks",
+            "line": 9,
+            "column": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "events": [
+        {
+          "id": "right.set",
+          "op": "set",
+          "args": {
+            "scope": "story",
+            "key": "route",
+            "value": "right"
+          },
+          "source": {
+            "file": "first.ks",
+            "line": 10,
+            "column": 1
+          }
+        },
+        {
+          "id": "right.text",
+          "op": "text",
+          "args": {
+            "text": "选择了右边。"
+          },
+          "source": {
+            "file": "first.ks",
+            "line": 11,
+            "column": 1
+          }
+        },
+        {
+          "id": "right.jump",
+          "op": "jump",
+          "args": {
+            "target": "done"
+          },
+          "source": {
+            "file": "first.ks",
+            "line": 12,
+            "column": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "done",
+      "events": [
+        {
+          "id": "done.unlock",
+          "op": "unlock",
+          "args": {
+            "item": "demo.completed"
+          },
+          "source": {
+            "file": "first.ks",
+            "line": 13,
+            "column": 1
+          }
+        },
+        {
+          "id": "done.wait",
+          "op": "wait",
+          "args": {
+            "duration_us": 250000
+          },
+          "source": {
+            "file": "first.ks",
+            "line": 13,
+            "column": 1
+          }
+        },
+        {
+          "id": "done.text",
+          "op": "text",
+          "args": {
+            "text": "结束。"
+          },
+          "source": {
+            "file": "first.ks",
+            "line": 14,
+            "column": 1
+          }
+        },
+        {
+          "id": "done.end",
+          "op": "end",
+          "args": {},
+          "source": {
+            "file": "first.ks",
+            "line": 15,
+            "column": 1
+          }
+        }
+      ]
+    }
+  ]
+}

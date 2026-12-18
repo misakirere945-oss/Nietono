@@ -1,0 +1,37 @@
+{
+  "spec_version": "0.1.0-draft.1",
+  "game": {
+    "id": "demo.synthetic",
+    "title": "双屏标准合成示例",
+    "content_version": "0.1.0"
+  },
+  "adapter": {
+    "id": "example.synthetic",
+    "version": "0.1.0",
+    "status": "example"
+  },
+  "source": {
+    "root": "source",
+    "encoding": "utf-8"
+  },
+  "profile": {
+    "id": "ntr-baseline",
+    "viewport": [
+      0,
+      24,
+      256,
+      144
+    ],
+    "fps": 12,
+    "heap_budget_bytes": 2097152,
+    "reserve_bytes": 1048576
+  },
+  "runtime": {
+    "id": "not-integrated",
+    "status": "not-integrated",
+    "capabilities": []
+  },
+  "ir": "ir.json",
+  "assets": "assets.json",
+  "acceptance": "acceptance.json"
+}

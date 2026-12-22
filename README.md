@@ -1,17 +1,26 @@
-# Nietono
+![Nietono 游戏库、Ever17、Remember11 与寒蝉两篇的双屏预览](Nietono_Dual_Preview.png)
 
-KRKR → NDS 移植标准与开发手册
+# Nietono for Nintendo DS
 
-**Nietono · 基于 NDS CPyMO 的 KRKR → NDS 通用移植引擎计划。**
+用一个启动器打开 Nietono 和已转换的 NDS PyMO 游戏。选中游戏后，上屏会显示封面、目录和引擎类型。蓝色 PyMO 调用内置 NDS CPyMO，红色 Nietono 使用原生运行时。
 
-当前发布：KNDS 0.1.0-draft.1 标准草案与主机端参考工具。KNDS 是本版协议和命令行工具的内部标识。
+[下载启动器与对应源码](https://github.com/misakirere945-oss/Nietono/raw/refs/heads/main/Nietono_Dual.zip) · [查看双屏原图](Nietono_Dual_Preview.png)
 
-名称由项目作者取自夏娜的刀名。Nietono 的直接上游是 [NDS CPyMO（CPyMO for Nintendo DS）](https://github.com/Blueteemo/CPyMO)，由千岚之夏（Blueteemo）维护。
+## 安装与操作
 
-目标是把已经在《魔法使之夜》移植中积累的经验，整理成其他人和 AI 能复用的移植契约：同一套运行时、明确的游戏适配器、统一资源与可核验的验收记录。
+1. 备份旧启动器和存档，将 `Nietono.nds` 放到卡上，合并 `_nds` 文件夹。源码目录 `Source` 无需复制到卡中。
+2. 保留已有游戏目录。Nietono 示例为 `/nietono/remember11/game.ndp`，PyMO 示例为 `/pymo/games/ever17/gameconfig.txt`。请保留整套 NDS 缓存、字体、剧本与影音文件。
+3. 上下选择、左右翻页，按 A 或 START 启动。触摸选中后再点一次进入，SELECT 重新扫描。
 
-当前交付有规范、JSON Schema、源码扫描器、项目校验器、IR 流程参考执行器和合成示例。**本仓库不含通用 NDS 可执行本体，也没有实现任意 KRKR 游戏自动转换。** 魔夜现有专用版保持原样，不受本草案影响。
+## 兼容范围
 
+本次在 melonDS 中验证了 Ever17 开场正文与快速存读、寒蝉出题篇和解题篇的章节选择，以及 Remember11 测试场景的菜单、分支和存读操作。完整剧情及全部影音仍需验证。下载包不含游戏数据。
+
+作者 Shana · 标志绘制 PF平凡橙 · 上游 [NDS CPyMO / Blueteemo](https://github.com/Blueteemo/CPyMO-Ports) 和 [CPyMO](https://github.com/Strrationalism/CPyMO)。源码及许可见压缩包内 Source 目录。
+
+## KRKR 移植标准与开发手册
+
+以下 KNDS 草案与主机端工具独立版本化。工具不会自动将任意 KRKR 游戏转换为可运行的数据包。
 ## 先读什么
 
 | 入口 | 用途 |
@@ -76,4 +85,4 @@ flowchart TD
 
 完整来源、基线和许可范围见 [UPSTREAM.md](UPSTREAM.md)。
 
-新写的本仓库文档、合成示例和独立主机工具使用 MIT。未捆绑现有引擎源码、SDK、模拟器、游戏素材、DLL 或用户存档。继承或修改 CPyMO 引擎时，须保留其 AGPL-3.0-or-later 及第三方许可，不能用本仓库 MIT 文件替换原许可证。见 [NOTICE.md](NOTICE.md)。
+新写的本仓库文档、合成示例和独立主机工具使用 MIT。双引擎压缩包中的源码与美术按各自许可和署名说明分发。继承或修改 CPyMO 引擎时，须保留其 AGPL-3.0-or-later 及第三方许可，不能用本仓库 MIT 文件替换原许可证。见 [NOTICE.md](NOTICE.md)。

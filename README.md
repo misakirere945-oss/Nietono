@@ -29,7 +29,7 @@
 ## 作者与上游
 
 - 项目开发与移植 · Shanaᴱᵛᵉʳ¹⁷
-- 标志绘制 · PF平凡橙
+- 美术与界面设计 · PF平凡橙
 - 测试与反馈 · 黑漆漆的炸弹魔
 - 直接上游 · [NDS CPyMO](https://github.com/Blueteemo/CPyMO)，千岚之夏（Blueteemo）维护
 

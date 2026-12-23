@@ -21,7 +21,7 @@
 <article><h3>Windows <small>x64　0.1.5 预发布</small></h3><p>内置 Kirikiri Z、ONScripter Yuri、CPyMO 和 melonDS。可添加 EXE，记录游玩时间。</p>
 <div class="actions"><a class="primary" href="https://github.com/misakirere945-oss/Nietono/releases/download/pc-v0.1.5/Nietono-PC-0.1.5-Setup-x64.exe">下载安装版 ↓</a><a href="https://github.com/misakirere945-oss/Nietono/releases/download/pc-v0.1.5/Nietono-PC-0.1.5-win64-offline.zip">免安装 ZIP ↓</a></div></article>
 <article><h3>Android <small>arm64　0.2.8 预发布</small></h3><p>支持 ONS、KRKR 和 NDS 双屏模拟。原版 Android PyMO 游戏可直接导入，兼容性仍在测试。</p><a href="https://github.com/misakirere945-oss/Nietono/releases/download/v0.2.8/Nietono-Engine-0.2.8.apk">下载 APK ↓</a></article>
-<article><h3>Nintendo DS <small>DS / DS Lite / DSi</small></h3><p>内置 Nietono 和 NDS CPyMO，读取为掌机适配的游戏包。启动器附带源码，游戏需另行准备。</p><a href="https://github.com/misakirere945-oss/Nietono/raw/refs/heads/main/Nietono_Dual.zip">下载双引擎版 ZIP ↓</a></article></div>
+<article><h3>Nintendo DS <small>ONS 直读预览版 06</small></h3><p>DS / DS Lite / DSi 支持原生 Nietono、NDS PyMO 和部分 ONS 游戏。<a href="#nds-guide">游戏目录怎么放？</a></p><a href="https://github.com/misakirere945-oss/Nietono/releases/download/nds-ons-preview06/Nietono-NDS-ONS-preview06.zip">06 完整包 ZIP ↓</a>　<a href="https://github.com/misakirere945-oss/Nietono/releases/download/nds-ons-preview06/Nietono-ONS06.nds">仅启动器 NDS ↓</a></article></div>
 <figure><a href="pc.png"><img src="pc.png" alt="Windows 游戏库的分类、游玩时长和游戏详情" width="1230" height="760"></a><figcaption>Windows 版 · 游戏库　<a href="pc.png">查看原图 ↗</a></figcaption></figure>
 </div></section>
 <div class="tint"><section class="wrap" id="ports"><h2>NDS 移植作品</h2>
@@ -34,9 +34,17 @@
 <section class="wrap columns" id="guide"><h2>使用教程</h2><div>
 <details open><summary>第一次添加游戏，选哪个文件夹？</summary><p>先解压游戏，保留全部子目录。在电脑版点「添加游戏」，安卓版点「导入游戏」。选择能直接看到下列文件的那一层目录。</p><dl><dt>ONS</dt><dd>0.txt、00.txt 或 nscript.dat</dd><dt>KRKR</dt><dd>data.xp3、其他 XP3 或 startup.tjs</dd><dt>PyMO</dt><dd>gameconfig.txt，连同脚本和影音目录一起保留</dd></dl><p>电脑版也能直接选游戏的 EXE。手机或塞班版 PyMO 的 APK、SIS 安装包需要先解包。</p></details>
 <details><summary>如何在电脑和手机上运行 NDS 移植包？</summary><p>添加包含 game.ndp 的 Nietono 游戏目录，或已转换并带有 NDS 缓存的 CPyMO 目录。首次启动会创建虚拟卡，大型游戏需要额外空间，请等写入完成。电脑和手机上的原版 PyMO 数据请直接选 PyMO。</p></details>
-<details><summary>如何放进 DS、DS Lite 和 DSi 的存储卡？</summary><p>先备份原启动器和存档。将 Nietono.nds 放在卡根目录，合并 _nds 目录。保留完整游戏文件夹，例如：</p><code>/nietono/remember11/game.ndp<br>/pymo/games/ever17/gameconfig.txt</code><p>启动后上下选择，左右翻页。按 A 或 START 确认，SELECT 重新扫描。</p></details>
+<details open id="nds-guide" style="scroll-margin-top:96px"><summary>NDS 06 怎么安装？游戏放在哪？</summary>
+<p>备份存储卡，解压 06 完整包，把 TF 里面的内容合并到卡根目录。打开卡就能看到 Nietono-ONS06.nds 和三个文件夹。已装 05 且字库齐全时，可只下载启动器。</p>
+<p>每款游戏放一个文件夹。下面两种 Ever17 对应不同版本，按手里的资源选一条即可。</p>
+<code style="overflow-wrap:anywhere;white-space:normal">/ons/Ever17/nscript.dat<br>/pymo/Ever17/gameconfig.txt<br>/nietono/Remember11/game.ndp</code>
+<p><strong>ONS</strong>　可直接读取部分原版脚本。入口也可以是 0.txt、00.txt 或 0.utf。保留资源包和子目录，视频仍需 .nvm 缓存。</p>
+<p><strong>PyMO</strong>　使用 NDS 移植包，保留 nds-cache、字体和影音文件。<br><strong>Nietono</strong>　复制含 game.ndp 的完整游戏目录。</p>
+<p>/nietono/ons/ 存放字库，请保留。原有的 /pymo/games/ 和 /nietono/games/ 仍可用。</p>
+<p>启动后按 SELECT 重新扫描，A 或 START 进入游戏。阅读 ONS 时，按 A 或轻触下屏翻页，X 呼出菜单，按住 R 快进。</p>
+<p><a href="https://github.com/misakirere945-oss/Nietono/releases/tag/nds-ons-preview06">06 更新和测试记录 ↗</a>　<a href="https://github.com/misakirere945-oss/Nietono/tree/main/platforms/nds">安装指南与旧版下载 ↗</a></p></details>
 <details><summary>更新前怎么保留进度？</summary><p>Windows 版从「数据目录」备份游戏库与虚拟卡，同时保存原游戏目录里的存档。安卓版请先备份，优先使用相同签名覆盖安装，卸载会清除应用私有数据。掌机版更新前建议完整备份存储卡。</p></details>
 </div></section>
 <section class="wrap columns" id="team"><h2>开发团队</h2><div><dl><dt>开发与移植</dt><dd>Shanaᴱᵛᵉʳ¹⁷</dd><dt>美术与界面设计</dt><dd>PF平凡橙</dd><dt>测试与反馈</dt><dd>黑漆漆的炸弹魔</dd></dl><p>感谢千岚之夏（Blueteemo）维护 NDS CPyMO，也感谢 PyMO、CPyMO、ONScripter Yuri、Kirikiri Z、Kirikiroid2 和 melonDS 的开发者。</p><a href="https://github.com/misakirere945-oss/Nietono#作者与上游">项目与上游说明 ↗</a></div></section>
-<section class="wrap columns" id="news"><h2>更新日志</h2><div><div id="feed"><a href="https://github.com/misakirere945-oss/CPYMO--NDS-port/releases/tag/remember11-nds-v0.1.6">Remember11　NDS 移植版 v0.1.6</a><a href="https://github.com/misakirere945-oss/Nietono/releases/tag/v0.2.8">Android 0.2.8　更新桌面图标与首页头像</a><a href="https://github.com/misakirere945-oss/Nietono/releases/tag/pc-v0.1.5">Windows 0.1.5　提供安装版与免安装版</a></div><a href="https://github.com/misakirere945-oss/Nietono/releases">全部引擎版本 ↗</a>　<a href="https://github.com/misakirere945-oss/CPYMO--NDS-port/releases">全部移植版本 ↗</a></div></section>
+<section class="wrap columns" id="news"><h2>更新日志</h2><div><div id="feed"><a href="https://github.com/misakirere945-oss/Nietono/releases/tag/nds-ons-preview06">Nintendo DS　ONS 直读预览版 06</a><a href="https://github.com/misakirere945-oss/CPYMO--NDS-port/releases/tag/remember11-nds-v0.1.6">Remember11　NDS 移植版 v0.1.6</a><a href="https://github.com/misakirere945-oss/Nietono/releases/tag/v0.2.8">Android 0.2.8　更新桌面图标与首页头像</a><a href="https://github.com/misakirere945-oss/Nietono/releases/tag/pc-v0.1.5">Windows 0.1.5　提供安装版与免安装版</a></div><a href="https://github.com/misakirere945-oss/Nietono/releases">全部引擎版本 ↗</a>　<a href="https://github.com/misakirere945-oss/CPYMO--NDS-port/releases">全部移植版本 ↗</a></div></section>
 </main><footer><div class="wrap bar"><a class="brand" href="#home">Nietono</a><a href="https://github.com/misakirere945-oss/Nietono/issues">反馈问题 ↗</a><a href="#home">回到顶部 ↑</a></div></footer></body></html>

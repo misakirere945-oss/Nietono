@@ -36,9 +36,9 @@ Nietono 用来整理和启动视觉小说。电脑和手机可以直接导入多
 
 ## Android
 
-**Nietono Engine 0.2.7**　arm64-v8a · 预发布版
+**Nietono Engine 0.2.8**　arm64-v8a · 预发布版
 
-[**下载 APK**](https://github.com/misakirere945-oss/Nietono/releases/download/v0.2.7/Nietono-Engine-0.2.7-rc2.apk) · [版本说明](https://github.com/misakirere945-oss/Nietono/releases/tag/v0.2.7) · [源码补丁](https://github.com/misakirere945-oss/Nietono/releases/download/v0.2.7/Nietono-Engine-0.2.7-rc2-source-patch.zip)
+[**下载 APK**](https://github.com/misakirere945-oss/Nietono/releases/download/v0.2.8/Nietono-Engine-0.2.8.apk) · [版本说明](https://github.com/misakirere945-oss/Nietono/releases/tag/v0.2.8) · [源码补丁](https://github.com/misakirere945-oss/Nietono/releases/download/v0.2.8/Nietono-Engine-0.2.8-source-patch.zip)
 
 在手机书架里导入游戏目录。ONS、KRKR 和原版 Android PyMO 资源都无需转换成 NDS 格式。
 
@@ -49,7 +49,7 @@ Nietono 用来整理和启动视觉小说。电脑和手机可以直接导入多
 | melonDS 1.1 | NDS ROM 和已移植的游戏，上下双屏显示 |
 | PyMO Android 1.2.0 | 原版 Android PyMO 资源，实验性支持 |
 
-ONS、KRKR 和 NDS 已有 Android 16 arm64 设备的实机通过反馈。PyMO 仍待实机验证。Android 版暂未接入 Nietono 原生运行核心。更新或卸载前请备份存档。
+0.2.8 更新了桌面图标和首页头像。此前 ONS、KRKR 和 NDS 已有 Android 16 arm64 设备的实机通过反馈。PyMO 仍待实机验证。Android 版暂未接入 Nietono 原生运行核心。更新或卸载前请备份存档。
 
 ## Nintendo DS
 

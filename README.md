@@ -6,7 +6,7 @@
 
 [Windows 电脑版](#windows)　·　[Android 手机版](#android)　·　[Nintendo DS 掌机版](#nintendo-ds)
 
-Nietono 用来整理和启动视觉小说。电脑和手机可以直接导入多种引擎的游戏目录。用 DS 掌机玩，需准备已移植的游戏数据。
+Nietono 用来整理和启动视觉小说。电脑和手机可以直接导入多种引擎的游戏目录。DS 掌机版可运行 Nietono 和 NDS PyMO 移植包，06 预览版还可以直接读取部分 ONS 游戏。
 
 ## Windows
 
@@ -53,18 +53,27 @@ Nietono 用来整理和启动视觉小说。电脑和手机可以直接导入多
 
 ## Nintendo DS
 
-**Nietono 双引擎版**　DS / DS Lite / DSi
+**ONS 直读预览版 06**　DS / DS Lite / DSi
 
-[**下载掌机版及源码**](https://github.com/misakirere945-oss/Nietono/raw/refs/heads/main/Nietono_Dual.zip) · [安装方法、按键与兼容记录](platforms/nds/)
+[**06 完整包**（含字库、源码）](https://github.com/misakirere945-oss/Nietono/releases/download/nds-ons-preview06/Nietono-NDS-ONS-preview06.zip) · [仅下载启动器（.nds）](https://github.com/misakirere945-oss/Nietono/releases/download/nds-ons-preview06/Nietono-ONS06.nds) · [06 版更新与测试说明](https://github.com/misakirere945-oss/Nietono/releases/tag/nds-ons-preview06)
 
-把 `Nietono.nds` 放到存储卡上，合并 `_nds` 目录，再按游戏类型放入已移植的资源。
+先备份存储卡。首次安装请解压完整包，把 `TF` **里面的内容**合并到卡根目录，启动 `/Nietono-ONS06.nds`。已装 05 且字库齐全时可只下载启动器。
 
-| 引擎 | 存储卡目录示例 | 适配作品举例 |
+### 游戏放在哪
+
+| 游戏类型 | 卡根目录下的路径示例 | 放置方法 |
 | --- | --- | --- |
-| Nietono | `/nietono/remember11/game.ndp` | Remember11 |
-| NDS CPyMO | `/pymo/games/ever17/gameconfig.txt` | Ever17、寒蝉鸣泣之时出题篇和解题篇 |
+| ONS | `/ons/Ever17/nscript.dat` | 解压后保留整款游戏，包括脚本、资源包和子目录。入口也可以是 `0.txt`、`00.txt` 或 `0.utf` |
+| NDS PyMO | `/pymo/Ever17/gameconfig.txt` | 使用已转换的掌机包，保留同级的 `nds-cache`、字体和影音资源 |
+| 原生 Nietono | `/nietono/Remember11/game.ndp` | 将移植包里的游戏文件夹整个复制过来 |
 
-NDS CPyMO 需要保留移植包里的 `nds-cache`、字体和影音文件。掌机版暂不支持直接运行原版 ONS、KRKR 脚本或未经转换的手机、电脑 PyMO 资源。
+每款游戏单独放一个文件夹，打开这一层就能看到入口文件。`/nietono/ons/` 是字库目录，请保留。旧的 `/pymo/games/` 和 `/nietono/games/` 仍可用。
+
+《Ever17》的两个例子分别对应 ONS 原版和 PyMO 移植版，按手里的游戏版本选择即可。掌机版暂不直接运行 KRKR 和未经转换的手机、电脑 PyMO 资源。
+
+在书架按 SELECT 重新扫描。阅读 ONS 时，按 A 或轻触下屏翻页，X 打开菜单，按住 R 快进。06 已加入 MIDI 合成和部分转场，视频仍需 .nvm 缓存。兼容性仅经 melonDS 部分路线测试。
+
+[安装方法、按键与兼容记录](platforms/nds/) · [旧版双引擎包](https://github.com/misakirere945-oss/Nietono/raw/refs/heads/main/Nietono_Dual.zip)
 
 ![Nintendo DS 游戏库、标题与章节选择画面，使用 melonDS 截取](Nietono_Dual_Preview.png)
 

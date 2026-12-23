@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nietono · 视觉小说游戏库</title>
+<meta name="description" content="下载 Windows、Android 和 Nintendo DS 版 Nietono，浏览 Remember11、魔法使之夜、Ever17 和寒蝉鸣泣之时的 NDS 移植作品。">
+<link rel="icon" href="avatar.webp"><link rel="stylesheet" href="site.css"><script defer src="site.js"></script>
+</head><body id="home">
+<header><div class="wrap bar"><a class="brand" href="#home"><img src="avatar.webp" width="44" height="44" alt="">Nietono</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">菜单 ☰</button>
+<nav id="nav"><a href="#home">首页</a><a href="#downloads">下载中心</a><a href="#ports">移植作品</a><a href="#guide">使用教程</a><a href="#team">开发团队</a><a href="#news">更新日志</a></nav>
+<a class="git" href="https://github.com/misakirere945-oss/Nietono">GitHub ↗</a></div></header>
+<main>
+<div class="hero"><div class="wrap"><div class="intro">
+<small>NIETONO NO SHANA</small><h1>Nietono<span>✦</span></h1>
+<h2>视觉小说游戏库</h2>
+<p>在电脑上收藏游戏，用手机随时开读。<br>还有为 Nintendo DS 双屏移植的故事。</p>
+<div class="actions"><a class="primary" href="#downloads">下载 Nietono　↓</a><button id="watch">▷　看宣传片</button></div>
+</div></div></div>
+<section id="downloads" class="wrap"><h2>下载中心</h2>
+<div class="down"><div class="choices">
+<article><h3>Windows <small>x64　0.1.5 预发布</small></h3><p>内置 Kirikiri Z、ONScripter Yuri、CPyMO 和 melonDS。可添加 EXE，记录游玩时间。</p>
+<div class="actions"><a class="primary" href="https://github.com/misakirere945-oss/Nietono/releases/download/pc-v0.1.5/Nietono-PC-0.1.5-Setup-x64.exe">下载安装版 ↓</a><a href="https://github.com/misakirere945-oss/Nietono/releases/download/pc-v0.1.5/Nietono-PC-0.1.5-win64-offline.zip">免安装 ZIP ↓</a></div></article>
+<article><h3>Android <small>arm64　0.2.8 预发布</small></h3><p>支持 ONS、KRKR 和 NDS 双屏模拟。原版 Android PyMO 游戏可直接导入，兼容性仍在测试。</p><a href="https://github.com/misakirere945-oss/Nietono/releases/download/v0.2.8/Nietono-Engine-0.2.8.apk">下载 APK ↓</a></article>
+<article><h3>Nintendo DS <small>DS / DS Lite / DSi</small></h3><p>内置 Nietono 和 NDS CPyMO，读取为掌机适配的游戏包。启动器附带源码，游戏需另行准备。</p><a href="https://github.com/misakirere945-oss/Nietono/raw/refs/heads/main/Nietono_Dual.zip">下载双引擎版 ZIP ↓</a></article></div>
+<figure><a href="pc.png"><img src="pc.png" alt="Windows 游戏库的分类、游玩时长和游戏详情" width="1230" height="760"></a><figcaption>Windows 版 · 游戏库　<a href="pc.png">查看原图 ↗</a></figcaption></figure>
+</div></section>
+<div class="tint"><section class="wrap" id="ports"><h2>NDS 移植作品</h2>
+<div class="show"><div><small>NIETONO　/　v0.1.6</small><h3>Remember11</h3><h4>无限轮回的时光</h4><p>一边是大雪封山的避难小屋，一边是与世隔绝的设施。跟随冬川心与优希堂悟，拼起同一段时间里的两份记忆。</p><a href="https://github.com/misakirere945-oss/CPYMO--NDS-port/releases/tag/remember11-nds-v0.1.6">下载完整包 · 1.83 GiB ↗</a>　<a href="https://github.com/misakirere945-oss/CPYMO--NDS-port/tree/main/ports/remember11">安装说明</a></div>
+<figure><video controls playsinline preload="none" poster="r11.jpg" src="remember11.mp4" aria-label="Remember11 NDS 移植版宣传片"></video><figcaption>55 秒 · 桌面为合成演示，游戏画面由 melonDS 录制。<a href="remember11.mp4">单独播放 ↗</a></figcaption></figure></div>
+<div class="pair"><a href="https://github.com/misakirere945-oss/CPYMO--NDS-port/releases/tag/mahoyo-v0.3.35"><img loading="lazy" src="mahoyo.png" alt="魔法使之夜"><strong>魔法使之夜　↗</strong>专用移植版 v0.3.35</a>
+<a href="https://github.com/misakirere945-oss/CPYMO--NDS-port/releases/tag/ever17-nds-v1.0.0"><img loading="lazy" src="ever17.png" alt="Ever17"><strong>Ever17　↗</strong>NDS CPyMO</a></div>
+<a class="higu" href="https://github.com/misakirere945-oss/CPYMO--NDS-port/releases/tag/higurashi-both-arcs-nds-v1.0.0">寒蝉鸣泣之时　出题篇与解题篇 <span>前往下载 ↗</span></a>
+</section></div>
+<section class="wrap columns" id="guide"><h2>使用教程</h2><div>
+<details open><summary>第一次添加游戏，选哪个文件夹？</summary><p>先解压游戏，保留全部子目录。在电脑版点「添加游戏」，安卓版点「导入游戏」。选择能直接看到下列文件的那一层目录。</p><dl><dt>ONS</dt><dd>0.txt、00.txt 或 nscript.dat</dd><dt>KRKR</dt><dd>data.xp3、其他 XP3 或 startup.tjs</dd><dt>PyMO</dt><dd>gameconfig.txt，连同脚本和影音目录一起保留</dd></dl><p>电脑版也能直接选游戏的 EXE。手机或塞班版 PyMO 的 APK、SIS 安装包需要先解包。</p></details>
+<details><summary>如何在电脑和手机上运行 NDS 移植包？</summary><p>添加包含 game.ndp 的 Nietono 游戏目录，或已转换并带有 NDS 缓存的 CPyMO 目录。首次启动会创建虚拟卡，大型游戏需要额外空间，请等写入完成。电脑和手机上的原版 PyMO 数据请直接选 PyMO。</p></details>
+<details><summary>如何放进 DS、DS Lite 和 DSi 的存储卡？</summary><p>先备份原启动器和存档。将 Nietono.nds 放在卡根目录，合并 _nds 目录。保留完整游戏文件夹，例如：</p><code>/nietono/remember11/game.ndp<br>/pymo/games/ever17/gameconfig.txt</code><p>启动后上下选择，左右翻页。按 A 或 START 确认，SELECT 重新扫描。</p></details>
+<details><summary>更新前怎么保留进度？</summary><p>Windows 版从「数据目录」备份游戏库与虚拟卡，同时保存原游戏目录里的存档。安卓版请先备份，优先使用相同签名覆盖安装，卸载会清除应用私有数据。掌机版更新前建议完整备份存储卡。</p></details>
+</div></section>
+<section class="wrap columns" id="team"><h2>开发团队</h2><div><dl><dt>开发与移植</dt><dd>Shanaᴱᵛᵉʳ¹⁷</dd><dt>美术与界面设计</dt><dd>PF平凡橙</dd><dt>测试与反馈</dt><dd>黑漆漆的炸弹魔</dd></dl><p>感谢千岚之夏（Blueteemo）维护 NDS CPyMO，也感谢 PyMO、CPyMO、ONScripter Yuri、Kirikiri Z、Kirikiroid2 和 melonDS 的开发者。</p><a href="https://github.com/misakirere945-oss/Nietono#作者与上游">项目与上游说明 ↗</a></div></section>
+<section class="wrap columns" id="news"><h2>更新日志</h2><div><div id="feed"><a href="https://github.com/misakirere945-oss/CPYMO--NDS-port/releases/tag/remember11-nds-v0.1.6">Remember11　NDS 移植版 v0.1.6</a><a href="https://github.com/misakirere945-oss/Nietono/releases/tag/v0.2.8">Android 0.2.8　更新桌面图标与首页头像</a><a href="https://github.com/misakirere945-oss/Nietono/releases/tag/pc-v0.1.5">Windows 0.1.5　提供安装版与免安装版</a></div><a href="https://github.com/misakirere945-oss/Nietono/releases">全部引擎版本 ↗</a>　<a href="https://github.com/misakirere945-oss/CPYMO--NDS-port/releases">全部移植版本 ↗</a></div></section>
+</main><footer><div class="wrap bar"><a class="brand" href="#home">Nietono</a><a href="https://github.com/misakirere945-oss/Nietono/issues">反馈问题 ↗</a><a href="#home">回到顶部 ↑</a></div></footer></body></html>

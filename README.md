@@ -6,7 +6,7 @@
 
 [Windows 电脑版](#windows)　·　[Mac 版](#mac)　·　[Android 手机版](#android)　·　[Nintendo DS 掌机版](#nintendo-ds)
 
-Nietono 用来整理和启动视觉小说。电脑和手机可以直接导入多种引擎的游戏目录。DS 掌机版支持原生 Nietono、NDS PyMO 和部分 ONS 游戏，08 预览版新增塞班 PyMO S60v3 原包直读测试。
+Nietono 用来整理和启动视觉小说。电脑和手机可以直接导入多种引擎的游戏目录。DS 掌机版支持原生 Nietono、NDS PyMO 和部分 ONS 游戏，也支持塞班 PyMO S60v3 原包直读（试验性）。
 
 ## Windows
 
@@ -67,13 +67,15 @@ Nietono 用来整理和启动视觉小说。电脑和手机可以直接导入多
 
 ## Nintendo DS
 
-**预览版 08**　DS / DS Lite / DSi
+**预览版 12**　DS / DS Lite / DSi
 
-[**下载 08 完整包**（ZIP，9.09 MB）](https://github.com/misakirere945-oss/Nietono/releases/download/nds-preview08/Nietono-NDS-08.zip) · [发布说明](https://github.com/misakirere945-oss/Nietono/releases/tag/nds-preview08)
+[**下载 12 完整包**（ZIP，9.17 MB）](https://github.com/misakirere945-oss/Nietono/releases/download/nds-preview12/Nietono-NDS-12.zip) · [发布说明](https://github.com/misakirere945-oss/Nietono/releases/tag/nds-preview12)
 
-**把 ZIP 里的全部内容直接解压到存储卡根目录。** 升级前先备份存档，合并同名文件夹，保留原有的 `_nds` 和游戏。打开卡就能看到 `Nietono.nds`，启动它即可。不要再套一层 `TF` 或 `Nietono-NDS-08`。
+**把 ZIP 里的全部内容直接解压到存储卡根目录。** 升级前先备份存档，合并同名文件夹，保留原有的 `_nds` 和游戏。打开卡就能看到 `Nietono.nds`，启动它即可。不要再套一层 `TF` 或 `Nietono-NDS-12`。
 
 ![08 红色书架、Ever17 标题和开场中文对白（melonDS 截图）](website/Nietono-NDS-08.png)
+
+12 版完善了 ONS 遮罩与马赛克转场、矩阵精灵、音频淡入淡出与多声道、部分归档及脚本功能。兼容性仍在测试，不能保证所有 ONS 游戏运行。
 
 ### 游戏放在哪
 

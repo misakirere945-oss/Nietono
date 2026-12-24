@@ -2,39 +2,48 @@
 
 [返回平台列表](../../README.md) · [旧版双引擎包](https://github.com/misakirere945-oss/Nietono/raw/refs/heads/main/Nietono_Dual.zip) · [旧版校验值](../../SHA256SUMS.txt)
 
-## ONS 直读预览版 06
-
-[**06 完整包**（含字库、源码）](https://github.com/misakirere945-oss/Nietono/releases/download/nds-ons-preview06/Nietono-NDS-ONS-preview06.zip) · [仅下载启动器（.nds）](https://github.com/misakirere945-oss/Nietono/releases/download/nds-ons-preview06/Nietono-ONS06.nds) · [06 版更新与测试说明](https://github.com/misakirere945-oss/Nietono/releases/tag/nds-ons-preview06)
+## 预览版 08
 
 适用于 DS、DS Lite 和 DSi。烧录卡需支持 DLDI。使用 melonDS 时，请挂载自制软件 SD 卡。
 
-先备份存储卡。首次安装请解压完整包，把 `TF` **里面的内容**合并到卡根目录，启动 `/Nietono-ONS06.nds`。已装 05 且字库齐全时可只下载启动器。
+[**下载 08 完整包**（ZIP，9.09 MB）](https://github.com/misakirere945-oss/Nietono/releases/download/nds-preview08/Nietono-NDS-08.zip) · [发布说明](https://github.com/misakirere945-oss/Nietono/releases/tag/nds-preview08)
 
-## 游戏目录
+**把 ZIP 里的全部内容直接解压到存储卡根目录。** 升级前先备份存档，合并同名文件夹，保留原有的 `_nds` 和游戏。打开卡就能看到 `Nietono.nds`，启动它即可。不要再套一层 `TF` 或 `Nietono-NDS-08`。
 
-| 游戏类型 | 卡根目录下的路径示例 | 放置方法 |
+![08 红色书架、Ever17 标题和开场中文对白（melonDS 截图）](../../website/Nietono-NDS-08.png)
+
+### 游戏放在哪
+
+每款游戏单独放一个文件夹，保留原有子目录。打开游戏文件夹就能看到下表里的入口文件。
+
+| 引擎或版本 | 卡根目录下的路径 | 需要保留的文件 |
 | --- | --- | --- |
-| ONS | `/ons/Ever17/nscript.dat` | 解压后保留整款游戏，包括脚本、资源包和子目录。入口也可以是 `0.txt`、`00.txt` 或 `0.utf` |
-| NDS PyMO | `/pymo/Ever17/gameconfig.txt` | 使用已转换的掌机包，保留同级的 `nds-cache`、字体和影音资源 |
-| 原生 Nietono | `/nietono/Remember11/game.ndp` | 将移植包里的游戏文件夹整个复制过来 |
+| 原生 Nietono | `/nietono/游戏名/` | `game.ndp` 和移植包资源 |
+| NDS PyMO | `/pymo/游戏名/` | `gameconfig.txt`、`nds-cache` 和配套资源 |
+| 塞班 PyMO S60v3（试验性） | `/python/游戏名/` | 原版 `gameconfig.txt`、`script` 和素材目录，无需预先转换 |
+| ONS | `/ons/游戏名/` | `0.txt`、`00.txt`、`0.utf` 或 `nscript.dat` 及完整资源分卷 |
 
-每款游戏单独放一个文件夹，打开这一层就能看到入口文件。`/nietono/ons/` 是字库目录，请保留。旧的 `/pymo/games/` 和 `/nietono/games/` 仍可用。
+例如，ONS 版《Ever17》的脚本放在 `/ons/Ever17/nscript.dat`。注意 `/nietono/ons/` 存放公共字库和码表，请保留。旧版的 `/pymo/games/` 和 `/nietono/games/` 仍可用。
 
-《Ever17》的 ONS 版和 NDS PyMO 移植版各选对应的一行即可。寒蝉两篇可分别放在 `/pymo/higurashi_question/` 和 `/pymo/higurashikai/`。出现缓存无效提示时，检查 NDS PyMO 移植包是否完整。手机、电脑 PyMO 原包需要先转换。
+书架上按 **X** 查看目录帮助，按 **SELECT** 重新扫描，按 **A** 或 **START** 启动游戏。
+
+TWiLight Menu++ 的上屏封面位于 `/_nds/TWiLightMenu/boxart/Nietono.nds.png`。请开启封面显示并保留启动器原名。书架中的游戏图标也可使用游戏目录下的 `icon.png`、`system/icon.png` 或 `cover.png`。
+
+S60v3 直读面向配置中标明 `platform,s60v3` 的 PyMO 游戏目录。请先解压游戏，不能直接运行 SIS、SISX、安卓安装包或 Python 程序。掌机版尚不支持 KRKR。
 
 ## ONS 阅读与存档
 
 A 或轻触下屏翻页，X 打开阅读菜单，按住 R 快进，遇到选项会停下。菜单内左右切换三个存档位，按 A 确认。存档写在游戏目录里。请勿用旧版读取 06 在脚本循环内保存的新档。
 
-06 支持 MIDI 合成、部分转场和震屏。视频仍需用完整包内的 Tools 生成同名 .nvm 缓存。部分脚本命令、素材格式和特效尚未支持，详见包内 README.txt。
+ONS 支持 MIDI 合成、部分转场和震屏。视频仍需用源码压缩包内的 Tools 生成同名 .nvm 缓存。部分脚本命令、素材格式和特效尚未支持，可参考源码包内的 ONS-06.txt。
 
 ## 游戏库操作
 
 上下选择，左右翻页，A 或 START 启动，SELECT 重新扫描，B 查看关于。触摸时点一次选中，再点一次启动。
 
-![双屏运行截图](../../Nietono_Dual_Preview.png)
-
 ## 兼容记录
+
+08 在 melonDS 中验证了《Ever17》ONS 版的标题菜单和开场中文对白。S60v3 用短脚本测试了 JPG 散图和 bg.pak 封包，尚未验证完整游戏、实体机和 TWiLight 桌面显示。
 
 06 在 melonDS 中测试了五部 ONS 作品。《Ever17》验证到海面对白与语音，《A Winter’s Tale》到达礼物选择，另三部作品沿测试路线快进回到标题。未在实体机验证。
 
@@ -42,4 +51,4 @@ A 或轻触下屏翻页，X 打开阅读菜单，按住 R 快进，遇到选项�
 
 ## 源码
 
-配置 devkitPro 的 NDS 工具链及 DEVKITPRO 环境变量后，在解压目录执行 `python3 Source/runtime/build.py`，输出为 `Source/runtime/Nietono.nds`。
+先解压 `/nietono/Nietono-08-source.zip`。配置 devkitPro 的 NDS 工具链及 DEVKITPRO 环境变量后，在解压目录执行 `python3 Source/runtime/build.py`，输出为 `Source/runtime/Nietono.nds`。

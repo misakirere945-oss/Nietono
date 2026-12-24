@@ -67,15 +67,15 @@ Nietono 用来整理和启动视觉小说。电脑和手机可以直接导入多
 
 ## Nintendo DS
 
-**预览版 12**　DS / DS Lite / DSi
+**预览版 14**　DS / DS Lite / DSi
 
-[**下载 12 完整包**（ZIP，9.17 MB）](https://github.com/misakirere945-oss/Nietono/releases/download/nds-preview12/Nietono-NDS-12.zip) · [发布说明](https://github.com/misakirere945-oss/Nietono/releases/tag/nds-preview12)
+[**下载 14 完整包**（ZIP，9.18 MB）](https://github.com/misakirere945-oss/Nietono/releases/download/nds-preview14/Nietono-NDS-14.zip) · [发布说明](https://github.com/misakirere945-oss/Nietono/releases/tag/nds-preview14)
 
-**把 ZIP 里的全部内容直接解压到存储卡根目录。** 升级前先备份存档，合并同名文件夹，保留原有的 `_nds` 和游戏。打开卡就能看到 `Nietono.nds`，启动它即可。不要再套一层 `TF` 或 `Nietono-NDS-12`。
+**把 ZIP 里的全部内容直接解压到存储卡根目录。** 升级前先备份存档，合并同名文件夹，保留原有的 `_nds` 和游戏。打开卡就能看到 `Nietono.nds`，启动它即可。不要再套一层 `TF` 或 `Nietono-NDS-14`。
 
 ![08 红色书架、Ever17 标题和开场中文对白（melonDS 截图）](website/Nietono-NDS-08.png)
 
-12 版完善了 ONS 遮罩与马赛克转场、矩阵精灵、音频淡入淡出与多声道、部分归档及脚本功能。兼容性仍在测试，不能保证所有 ONS 游戏运行。
+14 版沿用 12 版 ONS 解释器，补充旧版菜单指令、数字别名范围限制、内置子程序调用和 SPB 大背景解码。完整《水仙 1+2》资源在 melonDS 验证到开场剧情，尚未完成通关和真机测试。
 
 ### 游戏放在哪
 

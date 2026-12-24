@@ -4,7 +4,7 @@
 
 # Nietono
 
-[Windows 电脑版](#windows)　·　[Android 手机版](#android)　·　[Nintendo DS 掌机版](#nintendo-ds)
+[Windows 电脑版](#windows)　·　[Mac 版](#mac)　·　[Android 手机版](#android)　·　[Nintendo DS 掌机版](#nintendo-ds)
 
 Nietono 用来整理和启动视觉小说。电脑和手机可以直接导入多种引擎的游戏目录。DS 掌机版可运行 Nietono 和 NDS PyMO 移植包，06 预览版还可以直接读取部分 ONS 游戏。
 
@@ -34,11 +34,23 @@ Nietono 用来整理和启动视觉小说。电脑和手机可以直接导入多
 
 [版本说明](https://github.com/misakirere945-oss/Nietono/releases/tag/pc-v0.1.5) · [电脑版源码](https://github.com/misakirere945-oss/Nietono/releases/download/pc-v0.1.5/Nietono-PC-0.1.5-source.zip) · [SHA-256 校验值](https://github.com/misakirere945-oss/Nietono/releases/download/pc-v0.1.5/Nietono-PC-0.1.5-SHA256.txt)
 
+## Mac
+
+**Nietono Mac 0.1.1**　macOS 13 及以上 · Apple Silicon 和 Intel · 预发布版
+
+[**下载 Mac 通用版（ZIP）**](https://github.com/misakirere945-oss/Nietono/releases/download/mac-v0.1.1/Nietono-Mac-0.1.1-Universal.zip) · [版本说明](https://github.com/misakirere945-oss/Nietono/releases/tag/mac-v0.1.1) · [源码包](https://github.com/misakirere945-oss/Nietono/releases/download/mac-v0.1.1/Nietono-Mac-0.1.1-source.zip)
+
+解压后将 `Nietono.app` 拖进「应用程序」。点「添加游戏」选择文件夹或 Mac 游戏应用，双击卡片启动。书架会记录游玩时长，也可以按引擎筛选、收藏游戏或更换壁纸。
+
+内置 Kirikiri SDL2、ONScripter-insani、CPyMO 和 melonDS。NDS 移植目录首次启动时自动建卡。[查看 Mac 版游戏目录、兼容范围和存档位置](platforms/mac/README.md)
+
+此版使用本地自签名，未经 Apple 公证，尚未在 Mac 真机验证。系统可能阻止首次启动。
+
 ## Android
 
-**Nietono Engine 0.2.8**　arm64-v8a · 预发布版
+**Nietono Engine 0.3.0**　arm64-v8a · 预发布版
 
-[**下载 APK**](https://github.com/misakirere945-oss/Nietono/releases/download/v0.2.8/Nietono-Engine-0.2.8.apk) · [版本说明](https://github.com/misakirere945-oss/Nietono/releases/tag/v0.2.8) · [源码补丁](https://github.com/misakirere945-oss/Nietono/releases/download/v0.2.8/Nietono-Engine-0.2.8-source-patch.zip)
+[**下载 APK**](https://github.com/misakirere945-oss/Nietono/releases/download/v0.3.0/Nietono-Engine-0.3.0-nds.apk) · [版本说明](https://github.com/misakirere945-oss/Nietono/releases/tag/v0.3.0) · [源码补丁](https://github.com/misakirere945-oss/Nietono/releases/download/v0.3.0/Nietono-Engine-0.3.0-patch.zip)
 
 在手机书架里导入游戏目录。ONS、KRKR 和原版 Android PyMO 资源都无需转换成 NDS 格式。
 
@@ -49,7 +61,9 @@ Nietono 用来整理和启动视觉小说。电脑和手机可以直接导入多
 | melonDS 1.1 | NDS ROM 和已移植的游戏，上下双屏显示 |
 | PyMO Android 1.2.0 | 原版 Android PyMO 资源，实验性支持 |
 
-0.2.8 更新了桌面图标和首页头像。此前 ONS、KRKR 和 NDS 已有 Android 16 arm64 设备的实机通过反馈。PyMO 仍待实机验证。Android 版暂未接入 Nietono 原生运行核心。更新或卸载前请备份存档。
+0.3.0 新增每款游戏的累计游玩时长，切到后台暂停计时。修复了 NDS 虚拟卡同步时可能丢档的问题，并降低《Remember11》读档时的内存占用。剧情中按 START 选档保存，SELECT 选档读取，X 打开菜单。
+
+更新前请备份存档，使用同签名 APK 覆盖安装。不要卸载旧版或清空应用数据。
 
 ## Nintendo DS
 

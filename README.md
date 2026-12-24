@@ -67,15 +67,15 @@ Nietono 用来整理和启动视觉小说。电脑和手机可以直接导入多
 
 ## Nintendo DS
 
-**预览版 14**　DS / DS Lite / DSi
+**预览版 15**　DS / DS Lite / DSi
 
-[**下载 14 完整包**（ZIP，9.18 MB）](https://github.com/misakirere945-oss/Nietono/releases/download/nds-preview14/Nietono-NDS-14.zip) · [发布说明](https://github.com/misakirere945-oss/Nietono/releases/tag/nds-preview14)
+[**下载 15 完整包**（ZIP，9.19 MB）](https://github.com/misakirere945-oss/Nietono/releases/download/nds-preview15/Nietono-NDS-15.zip) · [发布说明](https://github.com/misakirere945-oss/Nietono/releases/tag/nds-preview15)
 
-**把 ZIP 里的全部内容直接解压到存储卡根目录。** 升级前先备份存档，合并同名文件夹，保留原有的 `_nds` 和游戏。打开卡就能看到 `Nietono.nds`，启动它即可。不要再套一层 `TF` 或 `Nietono-NDS-14`。
+**把 ZIP 里的全部内容直接解压到存储卡根目录。** 升级前先备份存档，合并同名文件夹，保留原有的 `_nds` 和游戏。打开卡就能看到 `Nietono.nds`，启动它即可。不要再套一层 `TF` 或 `Nietono-NDS-15`。
 
 ![08 红色书架、Ever17 标题和开场中文对白（melonDS 截图）](website/Nietono-NDS-08.png)
 
-14 版沿用 12 版 ONS 解释器，补充旧版菜单指令、数字别名范围限制、内置子程序调用和 SPB 大背景解码。完整《水仙 1+2》资源在 melonDS 验证到开场剧情，尚未完成通关和真机测试。
+15 版沿用 14 版 ONS 解释器，修复立绘和标题图透明度、左右拼接遮罩、原生 Alpha PNG、JPG/BMP 色键及精灵多帧。11 项像素测试及 melonDS 自制素材回归通过；完整《寒蝉》与真机仍待验证。
 
 ### 游戏放在哪
 

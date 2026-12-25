@@ -4,9 +4,9 @@
 
 # Nietono
 
-[Windows 电脑版](#windows)　·　[Mac 版](#mac)　·　[Android 手机版](#android)　·　[Nintendo DS 掌机版](#nintendo-ds)
+[Windows 电脑版](#windows)　·　[Mac 版](#mac)　·　[Android 手机版](#android)　·　[Nintendo DS 掌机版](#nintendo-ds)　·　[Symbian 塞班版](#symbian--塞班)
 
-Nietono 用来整理和启动视觉小说。电脑和手机可以直接导入多种引擎的游戏目录。DS 掌机版支持原生 Nietono、NDS PyMO 和部分 ONS 游戏，也支持塞班 PyMO S60v3 原包直读（试验性）。
+Nietono 用来整理和启动视觉小说。电脑和手机可以直接导入多种引擎的游戏目录。DS 掌机版支持原生 Nietono、NDS PyMO 和部分 ONS 游戏，也支持塞班 PyMO S60v3 原包直读（试验性）。独立 Symbian S60 版支持 S60v3 按键机与 S60v5 触屏机，可运行 PyMO 和 ONS。
 
 ## Windows
 
@@ -94,6 +94,23 @@ Nietono 用来整理和启动视觉小说。电脑和手机可以直接导入多
 
 [安装方法、按键与兼容记录](platforms/nds/) · [旧版双引擎包](https://github.com/misakirere945-oss/Nietono/raw/refs/heads/main/Nietono_Dual.zip)
 
+## Symbian / 塞班
+
+**Nietono S60 0.1.4**　S60v3 按键机 / S60v5 触屏机 · 预发布版
+
+[**下载完整安装包**（ZIP，8.57 MB）](https://github.com/misakirere945-oss/Nietono/releases/download/s60-v0.1.4/Nietono-S60-0.1.4-Native-TEST.zip)　·　[**下载升级 SIS**（179 KB）](https://github.com/misakirere945-oss/Nietono/releases/download/s60-v0.1.4/Nietono-S60-0.1.4-Native-TEST.sis)　·　[版本说明](https://github.com/misakirere945-oss/Nietono/releases/tag/s60-v0.1.4)
+
+0.1.4 改用原生书架列表，支持方向键、中键和触屏选择，启动 PyMO 与 ONS 游戏。已通过用户实机测试。
+
+首次安装请解压完整包，按照安装说明依次安装所需组件；已安装依赖及 0.1.3 的设备备份存档后可直接覆盖安装新 SIS。完整包内含源码与构建工具。
+
+| 引擎 | 存储卡目录 |
+| --- | --- |
+| PyMO 1.2.0 | `E:/Python/游戏名/`，含 `gameconfig.txt` |
+| 中文 ONS | `E:/ONS/游戏名/`，含 `0.txt` 或 `nscript.dat` |
+
+ONS 旧版固定目录由书架临时适配并恢复。原运行器内部按键映射未改动，部分设备可能存在按键冲突。
+
 ## 作者与上游
 
 - 开发与移植　Shanaᴱᵛᵉʳ¹⁷
@@ -104,19 +121,3 @@ Nietono 用来整理和启动视觉小说。电脑和手机可以直接导入多
 感谢 PyMO、[CPyMO](https://github.com/Strrationalism/CPyMO)、ONScripter Yuri、Kirikiri Z、Kirikiroid2、melonDS 及各位上游贡献者。
 
 仓库许可范围见 [NOTICE.md](NOTICE.md) 和 [UPSTREAM.md](UPSTREAM.md)。第三方引擎遵循各自的许可。Android 源码补丁未包含全部原生库的对应源码，无法单独构建完整应用。项目不提供未经授权的游戏资源。
-
-
-## Symbian / 塞班
-
-**Nietono S60 0.1.0 Preview**　S60v3 按键版 / S60v5 触屏版
-
-[版本说明](https://github.com/misakirere945-oss/Nietono/releases/tag/s60-v0.1.0-preview) · [源码与本地构建工具（ZIP）](https://github.com/misakirere945-oss/Nietono/releases/download/s60-v0.1.0-preview/Nietono-S60-0.1.0-preview-source.zip)
-
-<img src="https://github.com/misakirere945-oss/Nietono/releases/download/s60-v0.1.0-preview/Nietono-S60v3-preview.png" width="200" alt="S60v3 布局预览"> <img src="https://github.com/misakirere945-oss/Nietono/releases/download/s60-v0.1.0-preview/Nietono-S60v5-preview.png" width="200" alt="S60v5 布局预览">
-
-| 引擎 | 存储卡目录 |
-| --- | --- |
-| PyMO 1.2.0 | `E:/Python/游戏名/`，含 `gameconfig.txt` |
-| 中文 ONS | `E:/ONS/游戏名/`，含 `0.txt` 或 `nscript.dat` |
-
-支持多游戏扫描，ONS 旧版固定目录由书架临时适配并恢复。预览版需已有 Python 2.0、PIPS、PyMO 原 SIS 和 ChOnScripter。公开包不包含第三方运行器，安装前备份游戏存档。当前仅完成主机回归与 SIS 结构校验，效果图非实机截图，待 S60v3/v5 真机验证。

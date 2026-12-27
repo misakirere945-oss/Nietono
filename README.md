@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="website/hero-nietono-hd.png" alt="Nietono 首页插画" width="100%">
+</p>
+
+<p align="center">
   <img src="Nietono_Logo_Star.webp" alt="Nietono · Nietono no Shana" width="640">
 </p>
 
